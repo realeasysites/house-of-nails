@@ -71,5 +71,5 @@ module.exports = {
     { quote: 'Diem was amazing… she squeezed me in for a repair and matched the repair nail to my other nails flawlessly.', name: 'Amber D.', source: 'Vagaro' }
   ],
 
-  siteUrl: (process.env.SITE_URL || 'https://house-of-nails.onrender.com').replace(/\/$/, '')
+  siteUrl: (process.env.SITE_URL || 'https://house-of-nails-xx74.onrender.com').replace(/\/$/, '')
 };
