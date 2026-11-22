@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Group requests · House of Nails</title>
+  <link rel="icon" type="image/png" href="/img/favicon.png">
+  <link rel="stylesheet" href="/admin/assets/admin.css">
+  <link rel="stylesheet" href="/sa/admin/panel.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="tb-brand"><span class="tb-name">HOUSE <i>of</i> NAILS</span> <em>Dashboard</em></div>
+    <div class="tb-actions">
+      <a href="/" target="_blank" rel="noopener">View site</a>
+      <a href="https://www.vagaro.com/pro/" target="_blank" rel="noopener">Vagaro</a>
+      <a href="/api/admin/leads.csv">Export CSV</a>
+      <button id="logout" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main class="dash">
+    <section id="site-analytics" data-mode="booking" aria-label="Website traffic"></section>
+
+    <section class="stats" id="stats" aria-label="Request counts"></section>
+
+    <div class="dash-grid">
+      <section class="panel leads-panel" aria-labelledby="leadsTitle">
+        <div class="panel-head">
+          <h2 id="leadsTitle">Party &amp; group requests</h2>
+          <div class="filters">
+            <input id="search" type="search" placeholder="Search name, phone, occasion…" aria-label="Search requests">
+            <select id="statusFilter" aria-label="Filter by status"><option value="">All statuses</option></select>
+          </div>
+        </div>
+        <p class="hint">Everyday appointments book through Vagaro. This list is the website’s party &amp; group request form.</p>
+        <div id="leadList" class="lead-list"><p class="empty">Loading…</p></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/admin/assets/admin.js"></script>
+  <script src="/sa/admin/panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "house-of-nails-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "House of Nails (South Portland, ME). Website + party & group request dashboard. Built by Real Easy Sites on the Studio template.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "nodemailer": "^6.9.15"
+  }
+}

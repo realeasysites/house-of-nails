@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{name}} · Nail Salon in {{town}}, {{state}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{siteUrl}}/">
+  <meta name="theme-color" content="#141210">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{name}}">
+  <meta property="og:title" content="{{name}} · Nail Salon in {{town}}, {{state}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{siteUrl}}/">
+  <meta property="og:image" content="{{siteUrl}}/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The {{name}} logo">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="/img/favicon.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..600;1,400..500&family=Jost:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/css/site.css?v=1">
+  <script>document.documentElement.classList.add('js')</script>
+  {{{schema}}}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="{{name}}, back to top">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 38 20 20 38 2 20Z"/><text x="20" y="25.5" text-anchor="middle">HN</text></svg>
+      <span class="brand-name">House <em>of</em> Nails</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#menu">Menu</a>
+      <a href="#team">Team</a>
+      <a href="#groups">Parties</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="header-right">
+      <a class="header-phone" href="tel:{{phoneHref}}">{{phone}}</a>
+      <a class="btn btn-gold btn-sm" href="{{bookUrl}}" target="_blank" rel="noopener" data-book="header">Book now</a>
+    </div>
+    <details class="mnav">
+      <summary aria-label="Open menu"><span></span></summary>
+      <nav aria-label="Sections">
+        <a href="#menu">Menu &amp; prices</a>
+        <a href="#team">The team</a>
+        <a href="#groups">Parties &amp; groups</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Hours &amp; directions</a>
+        <a href="tel:{{phoneHref}}">Call {{phone}}</a>
+      </nav>
+    </details>
+  </header>
+
+  <main id="main">
+
+    <!-- ─────────────── Hero ─────────────── -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-logo">{{{logo}}}</div>
+        <h1 id="hero-title">Nails, lashes &amp; brows in South&nbsp;Portland</h1>
+        <p class="hero-line">{{promise}}. Book online any time, or walk in when a chair’s open.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="{{bookUrl}}" target="_blank" rel="noopener" data-book="hero">Book an appointment</a>
+          <a class="btn btn-line" href="tel:{{phoneHref}}">Call {{phone}}</a>
+        </div>
+        <ul class="hero-facts">{{{heroFacts}}}
+        </ul>
+      </div>
+      <div class="hero-photos">
+        <figure class="frame frame-tall">[[photo hero-1.jpg|A fresh set of nails done at House of Nails]]</figure>
+        <figure class="frame frame-sq">[[photo hero-2.jpg|Hand-painted nail art]]</figure>
+        <figure class="frame frame-sq2">[[photo hero-3.jpg|Inside the salon on Maine Mall Road]]</figure>
+      </div>
+    </section>
+
+    <!-- ─────────────── Color wall ─────────────── -->
+    <section class="colorwall" aria-labelledby="color-title">
+      <ul class="swatches" aria-hidden="true">
+        <li style="--c:#7a0f1f"></li><li style="--c:#b0172b"></li><li style="--c:#e2403d"></li><li style="--c:#f2876f"></li>
+        <li style="--c:#f6c1b3"></li><li style="--c:#efd9cc"></li><li style="--c:#d8b48a"></li><li style="--c:#b8955e"></li>
+        <li style="--c:#8a6a3d"></li><li style="--c:#4a2f27"></li><li style="--c:#1d1a18"></li><li style="--c:#5c4a6e"></li>
+        <li style="--c:#9c86c4"></li><li style="--c:#d9c7ea"></li><li style="--c:#f3b6cf"></li><li style="--c:#e0679b"></li>
+        <li style="--c:#a51e62"></li><li style="--c:#2f4f7a"></li><li style="--c:#7fa7d6"></li><li style="--c:#bfe0df"></li>
+        <li style="--c:#4f8a73"></li><li style="--c:#1f4d3d"></li><li style="--c:#e9c46a"></li><li style="--c:#f7f2ea"></li>
+      </ul>
+      <div class="colorwall-copy">
+        <h2 id="color-title">Come for the colors</h2>
+        <blockquote>
+          <p>“Beautiful and sparkly venue. The space is open and inviting, clean and has the most extensive color selection I have ever seen!!”</p>
+          <footer>Amber D., on Vagaro</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ─────────────── Known for ─────────────── -->
+    <section class="known" aria-labelledby="known-title">
+      <div class="section-head">
+        <p class="kicker">What we’re known for</p>
+        <h2 id="known-title">Bring the picture. We’ll do the rest.</h2>
+        <p class="lede">When you book, add a note about your design and whether you have a favorite tech. That way we pair you with someone who can best create your look.</p>
+      </div>
+      <ul class="known-grid">
+        <li>
+          <figure class="frame">[[photo known-designs.jpg|Detailed nail designs]]</figure>
+          <h3>Designs &amp; nail art</h3>
+          <p>Hand-painted art, French and ombré, chrome and charms, in coffin, almond or stiletto.</p>
+        </li>
+        <li>
+          <figure class="frame">[[photo known-dip.jpg|A glossy dip powder manicure]]</figure>
+          <h3>Dip powder</h3>
+          <p>Strong, glossy and made to last: classic, French, ombré or a full set with length.</p>
+        </li>
+        <li>
+          <figure class="frame">[[photo known-gelx.jpg|Long Gel-X extensions]]</figure>
+          <h3>Gel-X &amp; acrylic</h3>
+          <p>Lightweight Gel-X or classic acrylic, finished with gel polish in any shade.</p>
+        </li>
+        <li>
+          <figure class="frame">[[photo known-spa.jpg|A relaxing pedicure chair]]</figure>
+          <h3>Pedis &amp; the spa side</h3>
+          <p>Jelly and collagen pedis, waxing, threading, lash lifts, extensions and facials.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ─────────────── Menu ─────────────── -->
+    <section class="menu-sec" id="menu" aria-labelledby="menu-title">
+      <div class="section-head">
+        <p class="kicker">Menu &amp; prices</p>
+        <h2 id="menu-title">Pick your service</h2>
+        <p class="lede">Prices are from our booking menu. Most are “from” prices that change with length, design and removal.</p>
+      </div>
+      <div class="menu-tabs" role="tablist" aria-label="Service categories">{{{serviceTabs}}}
+      </div>
+      <div class="menu-panels">{{{serviceMenu}}}
+      </div>
+      <div class="menu-foot">
+        <p><b>Wearing gel or dip now?</b> Choose a service “with removal” when you book, so there’s time for it.</p>
+        <a class="btn btn-ink" href="{{bookUrl}}" target="_blank" rel="noopener" data-book="menu-footer">See open times</a>
+      </div>
+    </section>
+
+    <!-- ─────────────── Team ─────────────── -->
+    <section class="team" id="team" aria-labelledby="team-title">
+      <div class="section-head">
+        <p class="kicker">The team</p>
+        <h2 id="team-title">Twenty-plus techs and estheticians</h2>
+        <p class="lede">Have a favorite? Pick them when you book. New here? Leave it open and tell us what you have in mind.</p>
+      </div>
+      {{{teamList}}}
+      <p class="team-cta"><a class="btn btn-ink" href="{{bookUrl}}" target="_blank" rel="noopener" data-book="team">Book with your favorite</a></p>
+    </section>
+
+    <!-- ─────────────── Reviews ─────────────── -->
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="section-head on-dark">
+        <p class="kicker">5.0 on Vagaro</p>
+        <h2 id="reviews-title">“Now I will not go anywhere else”</h2>
+      </div>
+      <div class="review-row">{{{reviewList}}}
+      </div>
+    </section>
+
+    <!-- ─────────────── Parties & groups ─────────────── -->
+    <section class="groups" id="groups" aria-labelledby="groups-title">
+      <div class="groups-intro">
+        <p class="kicker">Parties &amp; groups</p>
+        <h2 id="groups-title">Bring the whole crew</h2>
+        <p class="lede">Bridal parties, birthdays, girls’ nights and little ones’ first mani-pedis. Send the details and we’ll call or text to line up chairs for everyone together.</p>
+        <figure class="frame">[[photo groups.jpg|Friends getting their nails done together]]</figure>
+      </div>
+
+      <form class="request" id="group-form" novalidate aria-labelledby="form-title">
+        <h3 id="form-title">Group request</h3>
+        <p class="form-sub">For one person, it’s quicker to <a href="{{bookUrl}}" target="_blank" rel="noopener" data-book="form-note">book online</a>.</p>
+
+        <div class="grid">
+          <label class="f"><span>Occasion</span>
+            <select name="occasion">
+              <option>Bridal party</option><option>Birthday</option><option>Girls’ night</option><option>Kids’ party</option><option>Work or team outing</option><option>Something else</option>
+            </select>
+          </label>
+          <label class="f"><span>Date</span>
+            <input type="date" name="event_date" aria-describedby="err-event_date">
+            <small class="err" id="err-event_date"></small>
+          </label>
+          <label class="f"><span>How many people?</span>
+            <input type="number" name="party_size" min="2" max="40" inputmode="numeric" placeholder="Including you" aria-describedby="err-party_size">
+            <small class="err" id="err-party_size"></small>
+          </label>
+          <label class="f"><span>Best time of day</span>
+            <select name="time_pref">
+              <option value="">No preference</option><option>Morning</option><option>Afternoon</option><option>Evening</option>
+            </select>
+          </label>
+          <label class="f"><span>Your name</span>
+            <input name="name" autocomplete="name" required aria-describedby="err-name">
+            <small class="err" id="err-name"></small>
+          </label>
+          <label class="f"><span>Phone</span>
+            <input type="tel" name="phone" autocomplete="tel" aria-describedby="err-phone">
+            <small class="err" id="err-phone"></small>
+          </label>
+          <label class="f f-wide"><span>Email <em>(optional)</em></span>
+            <input type="email" name="email" autocomplete="email" aria-describedby="err-email">
+            <small class="err" id="err-email"></small>
+          </label>
+        </div>
+
+        <fieldset class="checks">
+          <legend>What’s everyone getting?</legend>
+          <div class="check-grid">{{{groupChecks}}}
+          </div>
+        </fieldset>
+
+        <label class="f f-wide"><span>Anything else?</span>
+          <textarea name="message" rows="3" placeholder="Themes, colors, ages for a kids’ party…"></textarea>
+        </label>
+
+        <div class="trap" aria-hidden="true"><label>Leave this empty <input name="hn_trap" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="form-foot">
+          <button class="btn btn-gold" type="submit">Send request</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- ─────────────── Facebook ─────────────── -->
+    <section class="fb" aria-labelledby="fb-title">
+      <div class="fb-copy">
+        <p class="kicker">Fresh from the salon</p>
+        <h2 id="fb-title">New sets, every week</h2>
+        <p class="lede">{{fbFollowers}} people follow us on Facebook for new designs, seasonal colors and salon news. This feed updates on its own.</p>
+        <a class="btn btn-line-ink" href="{{fbUrl}}" target="_blank" rel="noopener" data-social="facebook">Follow on Facebook</a>
+        <ul class="gallery">
+          <li class="frame">[[photo gallery-1.jpg|A recent nail set]]</li>
+          <li class="frame">[[photo gallery-2.jpg|A recent nail set]]</li>
+          <li class="frame">[[photo gallery-3.jpg|A recent nail set]]</li>
+          <li class="frame">[[photo gallery-4.jpg|A recent nail set]]</li>
+        </ul>
+      </div>
+      <div class="fb-feed">
+        <iframe title="{{name}} on Facebook" src="{{fbEmbed}}" width="500" height="640" loading="lazy" allow="encrypted-media"></iframe>
+      </div>
+    </section>
+
+    <!-- ─────────────── Visit ─────────────── -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="visit-copy">
+        <p class="kicker">Visit</p>
+        <h2 id="visit-title">Find us on Maine Mall Road</h2>
+        <address>{{street}}<br>{{town}}, {{state}} {{zip}}</address>
+        <p class="visit-landmark">{{landmark}}. Free parking out front.</p>
+        <p class="visit-links">
+          <a href="{{mapsUrl}}" target="_blank" rel="noopener">Get directions</a>
+          <a href="tel:{{phoneHref}}">{{phone}}</a>
+        </p>
+        <table class="hours">
+          <caption>Hours</caption>
+          <tbody>{{{hoursRows}}}
+          </tbody>
+        </table>
+        <p class="visit-note">Appointments are recommended. Walk-ins are welcome when a tech is free.</p>
+        <details class="policy">
+          <summary>Cancellation policy</summary>
+          <p>Please call {{phone}} and leave a message at least 48 hours ahead to cancel. Later cancellations forfeit any deposit paid. Same-day cancellations and no-shows may need a deposit for future bookings. Deposits go toward your service or carry over to your next visit.</p>
+        </details>
+        <p class="visit-pay">We take Visa, Mastercard, Discover, debit and cash. Free Wi-Fi, kid friendly and LGBTQIA+ friendly.</p>
+      </div>
+      <div class="visit-map">
+        <iframe title="Map to {{name}} in {{town}}, {{state}}" src="{{mapEmbed}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-top">
+      <div class="foot-logo">{{{logo}}}</div>
+      <div class="foot-cols">
+        <div>
+          <h2>Visit</h2>
+          <p>{{street}}<br>{{town}}, {{state}} {{zip}}<br><a href="tel:{{phoneHref}}">{{phone}}</a></p>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Mon–Fri 9:30 am – 7 pm<br>Sat 9:30 am – 6 pm<br>Sun closed</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <p><a href="#menu">Menu &amp; prices</a><br><a href="#groups">Parties &amp; groups</a><br><a href="{{fbUrl}}" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© {{year}} {{name}}</p>
+      <p class="credit"><a href="https://getrealeasysites.com" target="_blank" rel="noopener">Website by Real Easy Sites</a></p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Quick actions">
+    <a class="btn btn-gold" href="{{bookUrl}}" target="_blank" rel="noopener" data-book="mobile-bar">Book now</a>
+    <a class="btn btn-line" href="tel:{{phoneHref}}">Call</a>
+  </div>
+
+  <script src="/js/site.js?v=1" defer></script>
+  <script src="/sa/t.js" defer></script>
+</body>
+</html>

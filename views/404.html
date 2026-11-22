@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found · {{name}}</title>
+  <link rel="icon" type="image/png" href="/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..600;1,400..500&family=Jost:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/css/site.css?v=1">
+  <style>
+    .lost { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 40px var(--gutter); }
+    .lost .hero-logo { margin: 0 auto 28px; }
+    .lost p { font: italic 1.4rem/1.4 var(--display); margin: 0 auto 28px; max-width: 26ch; }
+    .lost .row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  </style>
+</head>
+<body>
+  <main class="lost">
+    <div>
+      <div class="hero-logo">{{{logo}}}</div>
+      <p>That page isn’t here. The rest of the salon is.</p>
+      <div class="row">
+        <a class="btn btn-ink" href="/">Go to the home page</a>
+        <a class="btn btn-line" href="{{bookUrl}}" target="_blank" rel="noopener" data-book="404">Book online</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

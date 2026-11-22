@@ -1,0 +1,8 @@
+<svg class="logo-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="House of Nails, South Portland, Maine">
+  <path class="lg-diamond" d="M200 14 386 200 200 386 14 200Z" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path class="lg-diamond-in" d="M200 30 370 200 200 370 30 200Z" fill="none" stroke="currentColor" stroke-width="1"/>
+  <text class="lg-mono" x="200" y="214" text-anchor="middle" font-family="Playfair Display, Didot, Georgia, serif" font-size="176" font-weight="400" letter-spacing="-18" fill="var(--gold, #B8955E)" opacity=".9">HN</text>
+  <rect x="58" y="176" width="284" height="50" fill="var(--logo-band, #FAF7F2)"/>
+  <text x="200" y="213" text-anchor="middle" font-family="Playfair Display, Didot, Georgia, serif" font-size="35" font-weight="500" letter-spacing="2" fill="currentColor">HOUSE OF NAILS</text>
+  <text x="200" y="250" text-anchor="middle" font-family="Jost, Avenir Next, Helvetica, sans-serif" font-size="11" font-weight="500" letter-spacing="4.5" fill="currentColor">SOUTH PORTLAND, ME</text>
+</svg>
