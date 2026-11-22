@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..600;1,400..500&family=Jost:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=1">
+  <link rel="stylesheet" href="/css/site.css?v=2">
   <script>document.documentElement.classList.add('js')</script>
   {{{schema}}}
 </head>
@@ -75,11 +75,17 @@
         <ul class="hero-facts">{{{heroFacts}}}
         </ul>
       </div>
-      <div class="hero-photos">
-        <figure class="frame frame-tall">[[photo hero-1.jpg|A fresh set of nails done at House of Nails]]</figure>
-        <figure class="frame frame-sq">[[photo hero-2.jpg|Hand-painted nail art]]</figure>
-        <figure class="frame frame-sq2">[[photo hero-3.jpg|Inside the salon on Maine Mall Road]]</figure>
-      </div>
+      <ul class="hero-photos" aria-label="Recent sets from the salon">
+        <li class="frame">[[photo hero-1.jpg|Purple butterfly-wing nail art]]</li>
+        <li class="frame">[[photo hero-2.jpg|Fall plaid and burnt-orange almond nails]]</li>
+        <li class="frame">[[photo hero-3.jpg|Silver chrome nails with hand-painted detail]]</li>
+        <li class="frame">[[photo hero-4.jpg|Pink French tips with cheetah-print accents]]</li>
+        <li class="frame">[[photo hero-5.jpg|Nude almond nails with black French tips and tiny hearts]]</li>
+        <li class="frame">[[photo hero-6.jpg|Blue ombré nails with pearly shell art]]</li>
+        <li class="frame">[[photo hero-7.jpg|Brown and cream polka-dot almond nails with plaid accents]]</li>
+        <li class="frame">[[photo hero-8.jpg|Pink nails with hand-painted red filigree]]</li>
+        <li class="frame">[[photo hero-9.jpg|Dark green ombré stiletto nails]]</li>
+      </ul>
     </section>
 
     <!-- ─────────────── Color wall ─────────────── -->
@@ -110,22 +116,22 @@
       </div>
       <ul class="known-grid">
         <li>
-          <figure class="frame">[[photo known-designs.jpg|Detailed nail designs]]</figure>
+          <span class="known-icon" aria-hidden="true"></span>
           <h3>Designs &amp; nail art</h3>
           <p>Hand-painted art, French and ombré, chrome and charms, in coffin, almond or stiletto.</p>
         </li>
         <li>
-          <figure class="frame">[[photo known-dip.jpg|A glossy dip powder manicure]]</figure>
+          <span class="known-icon" aria-hidden="true"></span>
           <h3>Dip powder</h3>
           <p>Strong, glossy and made to last: classic, French, ombré or a full set with length.</p>
         </li>
         <li>
-          <figure class="frame">[[photo known-gelx.jpg|Long Gel-X extensions]]</figure>
+          <span class="known-icon" aria-hidden="true"></span>
           <h3>Gel-X &amp; acrylic</h3>
           <p>Lightweight Gel-X or classic acrylic, finished with gel polish in any shade.</p>
         </li>
         <li>
-          <figure class="frame">[[photo known-spa.jpg|A relaxing pedicure chair]]</figure>
+          <span class="known-icon" aria-hidden="true"></span>
           <h3>Pedis &amp; the spa side</h3>
           <p>Jelly and collagen pedis, waxing, threading, lash lifts, extensions and facials.</p>
         </li>
@@ -176,7 +182,7 @@
         <p class="kicker">Parties &amp; groups</p>
         <h2 id="groups-title">Bring the whole crew</h2>
         <p class="lede">Bridal parties, birthdays, girls’ nights and little ones’ first mani-pedis. Send the details and we’ll call or text to line up chairs for everyone together.</p>
-        <figure class="frame">[[photo groups.jpg|Friends getting their nails done together]]</figure>
+        <figure class="frame">[[photo groups.jpg|Two hands with matching red and white polka-dot French tips]]</figure>
       </div>
 
       <form class="request" id="group-form" novalidate aria-labelledby="form-title">
@@ -242,12 +248,6 @@
         <h2 id="fb-title">New sets, every week</h2>
         <p class="lede">{{fbFollowers}} people follow us on Facebook for new designs, seasonal colors and salon news. This feed updates on its own.</p>
         <a class="btn btn-line-ink" href="{{fbUrl}}" target="_blank" rel="noopener" data-social="facebook">Follow on Facebook</a>
-        <ul class="gallery">
-          <li class="frame">[[photo gallery-1.jpg|A recent nail set]]</li>
-          <li class="frame">[[photo gallery-2.jpg|A recent nail set]]</li>
-          <li class="frame">[[photo gallery-3.jpg|A recent nail set]]</li>
-          <li class="frame">[[photo gallery-4.jpg|A recent nail set]]</li>
-        </ul>
       </div>
       <div class="fb-feed">
         <iframe title="{{name}} on Facebook" src="{{fbEmbed}}" width="500" height="640" loading="lazy" allow="encrypted-media"></iframe>
