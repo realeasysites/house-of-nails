@@ -1,7 +1,7 @@
 :root {
-  --ink: #141210; --ink-2: #26221e; --gold: #B8955E; --gold-deep: #8C6C3C; --cream: #FAF7F2;
+  --ink: #141210; --ink-2: #26221e; --gold: #C6B964; --gold-deep: #7A6F2C; --cream: #FAF7F2;
   --line: #e3d9cb; --text: #141210; --muted: #6a6158; --ok: #2f8f5b; --err: #b0413e;
-  --s-new: #2e6fd8; --s-contacted: #B8955E; --s-booked: #2f8f5b; --s-not_booked: #8a8f96;
+  --s-new: #2e6fd8; --s-contacted: #C6B964; --s-booked: #2f8f5b; --s-not_booked: #8a8f96;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #FAF7F2; color: var(--text); }
